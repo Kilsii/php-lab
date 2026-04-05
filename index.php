@@ -1,4 +1,5 @@
 <?php
 $name = "Kilsi";
-echo "Hello, " . $name . "!";
+$greeting = "Hello, " . $name . "!";
+echo "<h1>" . $greeting . "</h1>";
 ?>
